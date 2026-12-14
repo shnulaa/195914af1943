@@ -1,7 +1,4 @@
 {
-  "schemaVersion": 1,
-  "channel": "test",
-  "applicationId": "com.github.tvbox.osc.jun",
-  "versionCode": 0,
-  "packages": {}
+  "payload": "{\"schemaVersion\":1,\"applicationId\":\"com.github.tvbox.osc.jun\",\"channel\":\"stable\",\"versionName\":\"1.0.3\",\"notes\":\"包含功能改进和问题修复。\",\"packages\":{\"universal\":{\"size\":33397975,\"sha256\":\"fbf2aa9bbcc2788499db193dd69870f22766b7dd1dea7d28c18c712eec4ea673\"},\"armeabi-v7a\":{\"size\":19896721,\"sha256\":\"e09fa4ea8e742375ac2e672aaa0ba80dfa051b9220ddd34e29969d27981ce677\"},\"arm64-v8a\":{\"size\":20820444,\"sha256\":\"0d0638a4c774d9a276d74e4f9d2aea808877d0ed3e85d7112330399cbf2b0be3\"}},\"versionCode\":1000003}",
+  "signature": "SKUDpEP3blzN1rt54TuWTJwV9uAt/cL69nEQu/5eJ3ol0q18vtp6lAevmdHA3UQaMVcXXfuOXlGIvYCCg7niQqIR1dstfbInepkSpOwqOulYOLiGW1IcIaOts53KCtTGYOczzTcDFZMqYcP1aH7Jcq1O6imD2hLtIONkwkbG8OvQoNyqEBWSNVEzf1lngEhQ6odqdOLPIghtT5N7DG0i+pCgHWlN7M8DJ8ncgsFA8p4k5AThr7QRFll4aHbkKcDTlt5FSXX9EpIrSyYTJJMsrRoB+gZ6RsN9sPWnodux7wT5UN9DOSX6HFX5ThfkUcVC3mwFZ760n8Yy5XFBW7gvax0golgTZ+ZaodoNP1zZjSmTRLuRBj45SQFBDXC3UvtaDQlabcYrD0VgQ5cXDSfNGmBT8OuvSMYxYYdi5W5JfZbYvwy3Oj5PmRxRvlm0d3ySOy0SK7WMqy+14QyU7jgL5HCdLn3bWL4jKtRuA/H5jlxuRXl8Wthe2Qbfs42Gxpng"
 }
